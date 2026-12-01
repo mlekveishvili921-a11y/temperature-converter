@@ -1,0 +1,45 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --color-bg: #eff6ff;
+    --color-card: #ffffff;
+    --color-text: #1e3a8a;
+    --color-accent: #2563eb;
+}
+
+body {
+    font-family: system-ui, sans-serif;
+    background-color: var(--color-bg);
+    color: var(--color-text);
+    line-height: 1.6;
+}
+
+.weather {
+    max-width: 440px;
+    margin: 56px auto;
+    padding: 32px 24px;
+    background-color: var(--color-card);
+    border-radius: 16px;
+}
+
+.weather__title {
+    margin-bottom: 8px;
+    color: var(--color-accent);
+}
+
+.weather__text {
+    margin-bottom: 16px;
+}
+
+.weather__formulas dt {
+    font-weight: 700;
+}
+
+.weather__formulas dd {
+    margin-bottom: 8px;
+    font-family: monospace;
+}
